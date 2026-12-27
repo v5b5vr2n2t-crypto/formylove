@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى حبيب عمري سليمي ✨</title>
+    <!-- تحميل Tailwind CSS للتصميم المتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل خطوط عربية رومانسية وأنيقة من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'soft-beige': '#FAF3EE',
+                        'warm-cream': '#FFFDF9',
+                        'blush-pink': '#F4D8DC',
+                        'dusty-rose': '#DDA9B1',
+                        'rose-gold': '#B87A82',
+                        'deep-rose': '#8E555E',
+                        'cocoa-text': '#5C4649',
+                    },
+                    fontFamily: {
+                        'amiri': ['Amiri', 'serif'],
+                        'tajawal': ['Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تنسيقات عامة للخلفية المتدرجة الدافئة */
+        body {
+            background: linear-gradient(135deg, #FAF3EE 0%, #F7E5E8 50%, #F2DCD0 100%);
+            font-family: 'Tajawal', sans-serif;
+            color: #5C4649;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* حركة القلوب واللمعات الخفيفة في الخلفية */
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) scale(0.6) rotate(0deg);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.6;
+            }
+            80% {
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-10vh) scale(1.1) rotate(25deg);
+                opacity: 0;
+            }
+        }
+
+        .floating-particle {
+            position: fixed;
+            bottom: -20px;
+            pointer-events: none;
+            z-index: 0;
+            animation: floatUp linear infinite;
+        }
+
+        /* تصميم الظرف ثلاثي الأبعاد */
+        .envelope-wrapper {
+            perspective: 1000px;
+            transition: transform 0.6s ease, opacity 0.6s ease;
+        }
+
+        .envelope {
+            position: relative;
+            width: 320px;
+            height: 220px;
+            background: #F4D8DC;
+            border-radius: 16px;
+            box-shadow: 0 20px 45px rgba(142, 85, 94, 0.18), 0 4px 12px rgba(184, 122, 130, 0.1);
+            cursor: pointer;
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @media (min-width: 640px) {
+            .envelope {
+                width: 400px;
+                height: 260px;
+            }
+        }
+
+        .envelope:hover {
+            transform: translateY(-6px);
+        }
+
+        /* الغطاء العلوي للظرف */
+        .envelope-flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #EBC3C9;
+            clip-path: polygon(0 0, 50% 56%, 100% 0);
+            border-top-left-radius: 16px;
+            border-top-right-radius: 16px;
+            transform-origin: top center;
+            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1), z-index 0.4s;
+            z-index: 3;
+            filter: drop-shadow(0 4px 6px rgba(142, 85, 94, 0.12));
+        }
+
+        /* الجوانب السفلية والجانبية للظرف */
+        .envelope-pocket {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #F8E3E6;
+            clip-path: polygon(0 100%, 0 0, 50% 54%, 100% 0, 100% 100%);
+            border-radius: 16px;
+            z-index: 2;
+        }
+
+        /* البطاقة الداخلية التي تنزلق للأعلى عند الفتح */
+        .envelope-card-preview {
+            position: absolute;
+            bottom: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 88%;
+            height: 85%;
+            background: #FFFDF9;
+            border-radius: 12px;
+            z-index: 1;
+            transition: transform 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) 0.35s;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding-top: 24px;
+            border: 1px solid #F2E2D9;
+        }
+
+        /* ختم الشمع على شكل قلب */
+        .wax-seal {
+            position: absolute;
+            top: 54%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 58px;
+            height: 58px;
+            background: radial-gradient(circle at 30% 30%, #D4909A, #A8646E);
+            border-radius: 50%;
+            z-index: 4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 16px rgba(142, 85, 94, 0.35), inset 0 2px 4px rgba(255, 255, 255, 0.4);
+            transition: transform 0.4s ease, opacity 0.4s ease;
+        }
+
+        @keyframes pulseSeal {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); }
+            50% { transform: translate(-50%, -50%) scale(1.08); }
+        }
+
+        .envelope:not(.open) .wax-seal {
+            animation: pulseSeal 2.5s ease-in-out infinite;
+        }
+
+        /* حالة فتح الظرف */
+        .envelope.open .envelope-flap {
+            transform: rotateX(180deg);
+            z-index: 0;
+        }
+
+        .envelope.open .wax-seal {
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.5);
+            pointer-events: none;
+        }
+
+        .envelope.open .envelope-card-preview {
+            transform: translate(-50%, -75%);
+        }
+
+        /* ملمس الورقة الناعم للرسالة */
+        .letter-paper {
+            background-color: #FFFDF9;
+            background-image: 
+                radial-gradient(rgba(221, 169, 177, 0.12) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(250, 243, 238, 0.5), rgba(255, 253, 249, 1));
+            background-size: 24px 24px, 100% 100%;
+            box-shadow: 0 25px 60px -15px rgba(142, 85, 94, 0.2), 0 0 0 1px rgba(235, 212, 206, 0.8);
+        }
+
+        /* حركة ظهور الرسالة والأمنية */
+        @keyframes revealSoft {
+            from {
+                opacity: 0;
+                transform: translateY(24px) scale(0.97);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .animate-reveal {
+            animation: revealSoft 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* حركة انفجار القلوب عند الضغط على زر الأمنية */
+        @keyframes burstParticle {
+            0% {
+                transform: translate(-50%, -50%) scale(0.5);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(1.2) rotate(var(--rot));
+                opacity: 0;
+            }
+        }
+
+        .burst-heart {
+            position: fixed;
+            pointer-events: none;
+            z-index: 50;
+            animation: burstParticle 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* تأثير النبض والبريق المتواصل لإطار بطاقة الأمنية */
+        @keyframes wishGlow {
+            0%, 100% {
+                box-shadow: 0 0 18px rgba(221, 169, 177, 0.45), 0 0 36px rgba(244, 216, 220, 0.35), inset 0 0 14px rgba(255, 255, 255, 0.6);
+                border-color: rgba(221, 169, 177, 0.7);
+            }
+            50% {
+                box-shadow: 0 0 28px rgba(184, 122, 130, 0.65), 0 0 50px rgba(221, 169, 177, 0.55), inset 0 0 22px rgba(255, 253, 249, 0.9);
+                border-color: rgba(184, 122, 130, 0.95);
+            }
+        }
+
+        .wish-card-glow {
+            animation: revealSoft 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards, wishGlow 2.8s ease-in-out infinite 0.8s;
+            background-size: 200% 200%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* لمعة عابرة (Shimmer) فوق بطاقة الأمنية */
+        .wish-card-glow::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 70%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%);
+            transform: skewX(-25deg);
+            animation: shimmerSweep 4s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes shimmerSweep {
+            0% { left: -120%; }
+            45%, 100% { left: 160%; }
+        }
+
+        /* حركة القلوب المزينة على زوايا بطاقة الأمنية */
+        @keyframes cornerBounce {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.22) rotate(10deg); }
+        }
+
+        .corner-heart {
+            position: absolute;
+            font-size: 1.1rem;
+            animation: cornerBounce 2.2s ease-in-out infinite;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        /* قلوب متساقطة/متطايرة احتفالية (Heart Confetti) */
+        @keyframes confettiFall {
+            0% {
+                transform: translateY(-10vh) translateX(0) rotate(0deg) scale(0.8);
+                opacity: 1;
+            }
+            85% {
+                opacity: 0.9;
+            }
+            100% {
+                transform: translateY(105vh) translateX(var(--drift)) rotate(var(--spin)) scale(1.1);
+                opacity: 0;
+            }
+        }
+
+        .confetti-heart {
+            position: fixed;
+            top: -5vh;
+            pointer-events: none;
+            z-index: 45;
+            animation: confettiFall linear forwards;
+        }
+
+        /* قلوب صغيرة عند الضغط في أي مكان في الشاشة */
+        @keyframes clickHeartPop {
+            0% {
+                transform: translate(-50%, -50%) scale(0.4) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(calc(-50% + var(--dx)), calc(-50% - 70px)) scale(1.25) rotate(var(--rot));
+                opacity: 0;
+            }
+        }
+
+        .click-heart {
+            position: fixed;
+            pointer-events: none;
+            z-index: 60;
+            animation: clickHeartPop 0.95s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="relative flex flex-col items-center justify-center p-4 sm:p-6 selection:bg-blush-pink selection:text-deep-rose">
+
+    <!-- حاوية القلوب واللمعات العائمة في الخلفية -->
+    <div id="background-particles" aria-hidden="true"></div>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="relative z-10 w-full max-w-2xl mx-auto flex flex-col items-center justify-center min-h-[85vh]">
+
+        <!-- ==================== الشاشة الأولى: الظرف المغلق ==================== -->
+        <section id="envelope-screen" class="flex flex-col items-center text-center transition-all duration-700 w-full">
+            
+            <!-- شارة التاريخ أعلى الظرف -->
+            <div class="mb-6 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/60 backdrop-blur-sm border border-blush-pink/80 shadow-sm text-rose-gold text-sm font-medium">
+                <span>✨</span>
+                <span>2026</span>
+                <span class="opacity-60">←</span>
+                <span>2027</span>
+                <span>✨</span>
+            </div>
+
+            <!-- النص الترحيبي الخارجي المخصص لسليمي -->
+            <h1 class="font-amiri text-3xl sm:text-4xl md:text-5xl font-bold text-deep-rose mb-3 leading-relaxed drop-shadow-sm">
+                إلى حبيب عمري سليمي
+            </h1>
+            <p class="text-cocoa-text/80 text-sm sm:text-base mb-10 max-w-xs sm:max-w-md">
+                عملتلك رسالة صغيرة من قلبي عشان نودّع بيها السنة دي ونبدأ السنة الجديدة سوا 🤍
+            </p>
+
+            <!-- الظرف التفاعلي -->
+            <div class="envelope-wrapper mb-10">
+                <div id="envelope" class="envelope" role="button" tabindex="0" aria-label="اضغط لفتح رسالة سليمي" onclick="openEnvelope()">
+                    <!-- البطاقة الداخلية -->
+                    <div class="envelope-card-preview">
+                        <span class="font-amiri text-lg text-rose-gold/80">كل سنة وأنت معايا ✨</span>
+                    </div>
+                    <!-- جسم الظرف -->
+                    <div class="envelope-pocket"></div>
+                    <!-- الغطاء العلوي -->
+                    <div class="envelope-flap"></div>
+                    <!-- ختم القلب -->
+                    <div class="wax-seal">
+                        <svg class="w-7 h-7 text-warm-cream drop-shadow-sm" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- زر فتح الرسالة -->
+            <button onclick="openEnvelope()" class="group inline-flex items-center gap-3 px-7 py-3.5 rounded-full bg-gradient-to-l from-dusty-rose to-rose-gold text-white font-medium text-base shadow-lg shadow-rose-gold/30 hover:shadow-xl hover:shadow-rose-gold/40 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300">
+                <span>اضغط لفتح الرسالة</span>
+                <span class="text-lg group-hover:scale-125 transition-transform duration-300">💌</span>
+            </button>
+        </section>
+
+        <!-- ==================== الشاشة الثانية: نص الرسالة ==================== -->
+        <section id="letter-screen" class="hidden w-full max-w-xl mx-auto">
+            <article class="letter-paper relative rounded-3xl p-6 sm:p-10 md:p-12 overflow-hidden">
+                
+                <!-- زخرفة زاوية ناعمة -->
+                <div class="absolute top-0 right-0 w-24 h-24 bg-blush-pink/30 rounded-bl-full -mr-6 -mt-6 pointer-events-none"></div>
+                <div class="absolute bottom-0 left-0 w-24 h-24 bg-soft-beige rounded-tr-full -ml-6 -mb-6 pointer-events-none"></div>
+
+                <!-- رأس الرسالة -->
+                <header class="relative text-center mb-8">
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-blush-pink/40 text-deep-rose mb-4">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                    <h2 class="font-amiri text-2xl sm:text-3xl font-bold text-deep-rose mb-2">
+                        كل سنة وأنت معايا يا سليمي ✨
+                    </h2>
+                    <div class="flex items-center justify-center gap-3">
+                        <span class="h-px w-10 bg-dusty-rose/60"></span>
+                        <span class="text-xs text-rose-gold tracking-widest font-medium">ديسمبر 2026</span>
+                        <span class="h-px w-10 bg-dusty-rose/60"></span>
+                    </div>
+                </header>
+
+                <!-- نص الرسالة الرومانسي -->
+                <div class="relative font-amiri text-lg sm:text-xl leading-[2.1] text-cocoa-text space-y-5 text-justify sm:text-right">
+                    <p class="font-bold text-deep-rose text-xl sm:text-2xl">
+                        حبيب عمري سليمي،
+                    </p>
+                    <p>
+                        السنة بتخلص وأحلى حاجة فيها بجد كانت وجودك في حياتي. شكراً على كل ضحكة، وكل موقف حلو، وكل لحظة حسيت فيها إني في أمان وطيبة جنبك. أنت مش بس حبيبي، أنت سندي وأقرب حد لقلبي واللي دايماً بيهون عليا أي حاجة صعبة.
+                    </p>
+                    <p>
+                        مكنتش أتخيل سنة تعدي عليا بالجمال ده لولا إنك فيها، وبجد كل يوم بيعدي حبي ليك بيزيد أكتر، وبحمد ربنا عليك وعلى قلبك الحلو ووجودك الدافي في أيامي.
+                    </p>
+                    <p>
+                        بدأت السنة الجاية وأنا مش عايزة من الدنيا أي حاجة غير إنك تفضل معايا، ونكبر سوا، ونحقق كل أحلامنا مع بعض.
+                    </p>
+                    <p class="pt-2 text-deep-rose font-bold text-xl sm:text-2xl text-center">
+                        كل سنة وأنت طيب يا نور عيني، وكل سنة وأنت حبيب عمري. بحبك أوي ❤️
+                    </p>
+                </div>
+
+                <!-- فاصل أنيق -->
+                <div class="my-8 flex items-center justify-center gap-2 text-dusty-rose/70">
+                    <span>✦</span>
+                    <span class="h-px w-16 bg-dusty-rose/40"></span>
+                    <span>♡</span>
+                    <span class="h-px w-16 bg-dusty-rose/40"></span>
+                    <span>✦</span>
+                </div>
+
+                <!-- زر الأمنية التفاعلي -->
+                <div class="relative flex flex-col items-center text-center">
+                    <button id="wish-btn" onclick="revealWish(event)" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-blush-pink/60 hover:bg-blush-pink border border-dusty-rose/50 text-deep-rose font-medium text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-300 active:scale-95">
+                        <span>دوس هنا عشان تشوف أمنيتي لينا</span>
+                        <span>✨</span>
+                    </button>
+
+                    <!-- صندوق الأمنية المخفي -->
+                    <div id="wish-box" class="hidden mt-5 w-full rounded-2xl bg-gradient-to-br from-soft-beige via-warm-cream to-blush-pink/50 border-2 border-dusty-rose/60 p-6 sm:p-7 text-center wish-card-glow">
+                        <!-- زينة القلوب المتحركة على الزوايا -->
+                        <span class="corner-heart top-2 right-3" style="animation-delay: 0s;">💖</span>
+                        <span class="corner-heart top-2 left-3" style="animation-delay: 0.4s;">✨</span>
+                        <span class="corner-heart bottom-2 right-3" style="animation-delay: 0.8s;">🌸</span>
+                        <span class="corner-heart bottom-2 left-3" style="animation-delay: 1.2s;">💗</span>
+
+                        <div class="relative z-10 space-y-3">
+                            <span class="inline-block text-2xl animate-pulse">❤️</span>
+                            <p class="font-amiri text-xl sm:text-2xl text-deep-rose font-bold leading-relaxed">
+                                "بتمنى أكمل معاك باقي عمري، وأبقى معاك في كل خطوة، ونفضل لبعض العمر كله."
+                            </p>
+                            <div class="flex items-center justify-center gap-2 text-rose-gold/80 text-sm pt-1">
+                                <span>♡</span><span>♥</span><span>✨</span><span>♥</span><span>♡</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- زر إضافي لإطلاق المزيد من القلوب الاحتفالية بعد ظهور الأمنية -->
+                    <button id="more-hearts-btn" onclick="triggerMoreHearts(event)" class="hidden mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/80 hover:bg-blush-pink/60 border border-dusty-rose/50 text-deep-rose text-sm font-medium shadow-sm hover:shadow-md transition-all duration-300 active:scale-95">
+                        <span>اضغط لإطلاق قلوب أكتر</span>
+                        <span>💖✨</span>
+                    </button>
+                </div>
+
+                <!-- زر إعادة إغلاق الرسالة وفتحها مرة أخرى -->
+                <div class="mt-8 pt-4 border-t border-blush-pink/50 flex justify-center">
+                    <button onclick="closeEnvelope()" class="inline-flex items-center gap-1.5 text-xs sm:text-sm text-rose-gold hover:text-deep-rose transition-colors py-2 px-4 rounded-full hover:bg-soft-beige/80">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h10a8 8 0 018 8v2M3 10l6 6m-6-6l6-6"/>
+                        </svg>
+                        <span>ارجع للظرف تاني</span>
+                    </button>
+                </div>
+
+            </article>
+        </section>
+
+    </main>
+
+    <script>
+        let celebrationInterval = null;
+
+        // إنشاء القلوب واللمعات العائمة في الخلفية عند تحميل الصفحة
+        function createBackgroundParticles() {
+            const container = document.getElementById('background-particles');
+            const symbols = ['♡', '♥', '✨', '•', '♡', '💗', '🌸'];
+            const colors = ['#DDA9B1', '#EBC3C9', '#B87A82', '#E5C6B5', '#D48C98'];
+            const count = 28;
+
+            for (let i = 0; i < count; i++) {
+                const particle = document.createElement('span');
+                particle.className = 'floating-particle';
+                particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+                particle.style.left = Math.random() * 100 + 'vw';
+                particle.style.color = colors[Math.floor(Math.random() * colors.length)];
+                particle.style.fontSize = (Math.random() * 18 + 12) + 'px';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                particle.style.animationDelay = (Math.random() * 10) + 's';
+                container.appendChild(particle);
+            }
+        }
+
+        // فتح الظرف والانتقال السلس لشاشة الرسالة
+        function openEnvelope() {
+            const envelope = document.getElementById('envelope');
+            const envelopeScreen = document.getElementById('envelope-screen');
+            const letterScreen = document.getElementById('letter-screen');
+
+            // منع التكرار أثناء الحركة
+            if (envelope.classList.contains('open')) return;
+
+            envelope.classList.add('open');
+
+            // إخفاء الظرف وإظهار الرسالة بعد انتهاء حركة فتح الغطاء وانزلاق البطاقة
+            setTimeout(() => {
+                envelopeScreen.classList.add('opacity-0', 'scale-95');
+                setTimeout(() => {
+                    envelopeScreen.classList.add('hidden');
+                    letterScreen.classList.remove('hidden');
+                    letterScreen.classList.add('animate-reveal');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }, 400);
+            }, 950);
+        }
+
+        // العودة إلى الظرف المغلق
+        function closeEnvelope() {
+            const envelope = document.getElementById('envelope');
+            const envelopeScreen = document.getElementById('envelope-screen');
+            const letterScreen = document.getElementById('letter-screen');
+            const wishBox = document.getElementById('wish-box');
+            const wishBtn = document.getElementById('wish-btn');
+            const moreHeartsBtn = document.getElementById('more-hearts-btn');
+
+            // إيقاف المطر الاحتفالي عند العودة للظرف
+            if (celebrationInterval) {
+                clearInterval(celebrationInterval);
+                celebrationInterval = null;
+            }
+
+            letterScreen.classList.add('hidden');
+            letterScreen.classList.remove('animate-reveal');
+
+            envelope.classList.remove('open');
+            envelopeScreen.classList.remove('hidden');
+            
+            // إعادة تعيين صندوق الأمنية
+            wishBox.classList.add('hidden');
+            wishBox.classList.remove('animate-reveal');
+            wishBtn.classList.remove('hidden');
+            moreHeartsBtn.classList.add('hidden');
+
+            setTimeout(() => {
+                envelopeScreen.classList.remove('opacity-0', 'scale-95');
+            }, 50);
+        }
+
+        // إظهار الأمنية مع انفجار احتفالي كثيف ومتواصل من القلوب واللمعات
+        function revealWish(event) {
+            const wishBox = document.getElementById('wish-box');
+            const wishBtn = document.getElementById('wish-btn');
+            const moreHeartsBtn = document.getElementById('more-hearts-btn');
+
+            // إطلاق انفجار قوي من القلوب من مكان الضغط
+            const rect = event.currentTarget.getBoundingClientRect();
+            const originX = rect.left + rect.width / 2;
+            const originY = rect.top + rect.height / 2;
+            spawnHeartBurst(originX, originY, 42);
+
+            // إطلاق مطر قلوب احتفالي كثيف من الأعلى
+            spawnHeartConfetti(32);
+
+            // استمرار إطلاق قلوب خفيفة كل ثانيتين لإبقاء الجو احتفالياً وحياً
+            if (!celebrationInterval) {
+                celebrationInterval = setInterval(() => {
+                    spawnHeartConfetti(5);
+                }, 2000);
+            }
+
+            wishBtn.classList.add('hidden');
+            wishBox.classList.remove('hidden');
+            moreHeartsBtn.classList.remove('hidden');
+            moreHeartsBtn.classList.add('animate-reveal');
+        }
+
+        // زر إطلاق المزيد من القلوب الاحتفالية
+        function triggerMoreHearts(event) {
+            const rect = event.currentTarget.getBoundingClientRect();
+            const originX = rect.left + rect.width / 2;
+            const originY = rect.top + rect.height / 2;
+            spawnHeartBurst(originX, originY, 35);
+            spawnHeartConfetti(22);
+        }
+
+        // دالة لتوليد القلوب المتطايرة (Burst) بأحجام ودرجات متعددة
+        function spawnHeartBurst(x, y, particleCount = 30) {
+            const emojis = ['❤️', '💖', '💗', '💕', '💓', '🤍', '✨', '🌸', '💛'];
+
+            for (let i = 0; i < particleCount; i++) {
+                const heart = document.createElement('span');
+                heart.className = 'burst-heart';
+                heart.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                heart.style.left = x + 'px';
+                heart.style.top = y + 'px';
+                heart.style.fontSize = (Math.random() * 18 + 14) + 'px';
+
+                // حساب اتجاه عشوائي لكل قلب
+                const angle = Math.random() * Math.PI * 2;
+                const distance = Math.random() * 210 + 55;
+                const tx = Math.cos(angle) * distance + 'px';
+                const ty = Math.sin(angle) * distance - 50 + 'px';
+                const rot = (Math.random() * 90 - 45) + 'deg';
+
+                heart.style.setProperty('--tx', tx);
+                heart.style.setProperty('--ty', ty);
+                heart.style.setProperty('--rot', rot);
+
+                document.body.appendChild(heart);
+
+                // إزالة العنصر بعد انتهاء الحركة
+                setTimeout(() => heart.remove(), 1250);
+            }
+        }
+
+        // دالة لإطلاق مطر القلوب واللمعات (Heart Confetti) من أعلى الشاشة
+        function spawnHeartConfetti(count = 20) {
+            const emojis = ['❤️', '💖', '💗', '💕', '✨', '🌸', '💛', '🩷'];
+            for (let i = 0; i < count; i++) {
+                const heart = document.createElement('span');
+                heart.className = 'confetti-heart';
+                heart.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                heart.style.left = (Math.random() * 100) + 'vw';
+                heart.style.fontSize = (Math.random() * 16 + 14) + 'px';
+
+                const duration = Math.random() * 2.5 + 3;
+                const delay = Math.random() * 0.8;
+                const drift = (Math.random() * 120 - 60) + 'px';
+                const spin = (Math.random() * 360 - 180) + 'deg';
+
+                heart.style.animationDuration = duration + 's';
+                heart.style.animationDelay = delay + 's';
+                heart.style.setProperty('--drift', drift);
+                heart.style.setProperty('--spin', spin);
+
+                document.body.appendChild(heart);
+                setTimeout(() => heart.remove(), (duration + delay) * 1000 + 200);
+            }
+        }
+
+        // تفاعل عند الضغط في أي مكان في الشاشة لتوليد قلوب صغيرة (Click Heart Effect)
+        document.addEventListener('click', function(e) {
+            // تجاهل الضغط على الأزرار الأساسية لتجنب التداخل مع الانفجار الكبير
+            if (e.target.closest('button') || e.target.closest('#envelope')) return;
+
+            const emojis = ['💖', '💗', '✨', '💕', '❤️'];
+            const count = 3;
+            for (let i = 0; i < count; i++) {
+                const heart = document.createElement('span');
+                heart.className = 'click-heart';
+                heart.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                heart.style.left = e.clientX + 'px';
+                heart.style.top = e.clientY + 'px';
+                heart.style.fontSize = (Math.random() * 10 + 14) + 'px';
+                heart.style.setProperty('--dx', (Math.random() * 50 - 25) + 'px');
+                heart.style.setProperty('--rot', (Math.random() * 40 - 20) + 'deg');
+
+                document.body.appendChild(heart);
+                setTimeout(() => heart.remove(), 1000);
+            }
+        });
+
+        // دعم فتح الظرف بلوحة المفاتيح أيضاً
+        document.getElementById('envelope').addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                openEnvelope();
+            }
+        });
+
+        // تشغيل القلوب الخلفية عند اكتمال تحميل الصفحة
+        try {
+            window.addEventListener('DOMContentLoaded', createBackgroundParticles);
+        } catch (err) {
+            console.error('Error initializing particles:', err);
+        }
+    </script>
+</body>
+</html>
